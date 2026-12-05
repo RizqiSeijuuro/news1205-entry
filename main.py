@@ -2,6 +2,13 @@ import os
 import struct
 import zlib
 
+"""Generates a newspaper-style front-page PNG for the make.fun
+news-image-20261205 bounty entry. The PNG is produced with a hand-rolled
+encoder (zlib-compressed IDAT chunks assembled manually via struct/zlib,
+no imaging library), and the layout code renders headlines, columns, and
+rules using a built-in 5x7 pixel bitmap font to look like a print newspaper.
+"""
+
 # ---------------------------------------------------------------------------
 # Canvas / output configuration
 # ---------------------------------------------------------------------------
